@@ -10,7 +10,7 @@ De pe [OpenGameArt](https://opengameart.org/) provin sunetele [CC0](https://crea
 
 ## Listele de cuvinte din Iute la vorbă
 
-Am filtrat dicționarul românesc RoSpell 3.3.10 (© 2005–2013 RoSpell Team), am adăugat forme flexionare și am revizuit familiile de cuvinte și selecțiile pentru ghicitori. [Sursa dicționarului românesc, modificările și mențiunile de autor](https://codedusoleil-harababoom.web.app/words/ro-99956abc.zip) sunt disponibile sub [licența publică Mozilla 2.0](https://www.mozilla.org/MPL/2.0/).
+Am filtrat dicționarul românesc RoSpell 3.3.10 (© 2005–2013 RoSpell Team), am adăugat forme flexionare și am revizuit familiile de cuvinte și selecțiile pentru ghicitori. [Sursa dicționarului românesc, modificările și mențiunile de autor](https://codedusoleil-harababoom.web.app/words/ro-623d2d00.zip) sunt disponibile sub [licența publică Mozilla 2.0](https://www.mozilla.org/MPL/2.0/).
 
 Listele în engleză sunt adaptate din [English Speller Database](https://github.com/en-wl/wordlist/blob/92f7c7b7943e0f51d29a267cb5f402d5ed78f28b/Copyright), realizată de Kevin Atkinson. Mențiunile complete pentru ambele dicționare sunt în secțiunea Licențe din aplicație.
 
