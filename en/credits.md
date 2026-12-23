@@ -10,7 +10,7 @@ The [CC0](https://creativecommons.org/publicdomain/zero/1.0/) recordings from [O
 
 ## Hot Mouth word lists
 
-We filtered the Romanian RoSpell 3.3.10 dictionary (© 2005–2013 RoSpell Team), expanded word forms and edited word families and puzzle selections. The [Romanian dictionary source, changes and notices](https://codedusoleil-harababoom.web.app/words/ro-99956abc.zip) are available under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/).
+We filtered the Romanian RoSpell 3.3.10 dictionary (© 2005–2013 RoSpell Team), expanded word forms and edited word families and puzzle selections. The [Romanian dictionary source, changes and notices](https://codedusoleil-harababoom.web.app/words/ro-623d2d00.zip) are available under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/).
 
 The English lists are adapted from Kevin Atkinson’s [English Speller Database](https://github.com/en-wl/wordlist/blob/92f7c7b7943e0f51d29a267cb5f402d5ed78f28b/Copyright). See Licenses in the app for the full notices for both dictionaries.
 
